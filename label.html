@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Handloom Rolled Bandage – CHIRAG</title>
+
+<style>
+:root {
+  --brand-red: #f05c54;
+  --text: #333;
+  --muted: #777;
+  --bg: #fff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fafafa;
+  font: 16px/1.4 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  padding: 20px;
+}
+
+/* === MAIN LABEL BOX === */
+.sheet {
+  width: 700px;
+  margin: auto;
+  background: var(--bg);
+  border: 2px solid var(--brand-red);
+  box-shadow: 0 6px 18px rgba(0,0,0,.05);
+  padding-bottom: 4px;
+}
+
+/* === HEADER === */
+.ribbon {
+  background: var(--brand-red);
+  color: #fff;
+  padding: 5px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.ribbon .brand-small {
+  font-weight: 900;
+  color: #fff;
+  opacity: 0.9;
+  transform: rotate(-45deg);
+  position: absolute;
+  left: -2px;
+  top: 20px;
+  font-size: 26px;
+  white-space: nowrap;
+}
+
+.ribbon .brand {
+  font-size: 52px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-align: center;
+  flex: 1;
+  margin-right: 30px;
+}
+
+.lamp {
+  position: absolute;
+  right: 10px;
+  top: -5px;
+  width: 90px;
+  height: 90px;
+}
+
+/* === TITLE SECTION === */
+.title {
+  text-align: center;
+  padding: 12px 10px;
+  border-bottom: 2px solid var(--brand-red);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.title h2 {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1.1;
+  transform: scale(1.1);
+  color: #2d2d2d;
+}
+
+.title .note {
+  color: var(--muted);
+  font-size: 16px;
+  margin-top: 6px;
+  transform: scale(1.05);
+}
+
+/* === CONTENT GRID === */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 2px solid var(--brand-red);
+}
+
+.col {
+  padding: 8px 12px;
+  border-right: 2px solid var(--brand-red);
+}
+
+.col:last-child { border-right: none; }
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 3px 0;
+  flex-wrap: wrap;
+}
+
+.label {
+  font-weight: 600;
+  min-width: 140px;
+  color: var(--text);
+  font-size: 17px;
+}
+
+.value {
+  font-weight: 700;
+  font-size: 18px;
+  color: #1f1f1f;
+}
+
+.subtle {
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.dims {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 10px;
+  margin-top: 4px;
+}
+
+.warn {
+  margin-top: 6px;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 15px;
+  color: #b0403a;
+}
+
+/* === FOOTER / MANUFACTURER === */
+.footer {
+  text-align: center;
+  padding: 12px 10px 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer .maker {
+  color: var(--brand-red);
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  line-height: 1.1;
+  transform: scale(1.7);
+  transform-origin: center;
+  margin-bottom: 4px;
+}
+
+.footer .addr {
+  color: var(--muted);
+  font-size: 16px;
+  margin-top: 6px;
+  transform: scale(0.9);
+  transform-origin: center;
+}
+
+/* === PRINT OPTIMIZATION === */
+@media print {
+  body { background: #fff; padding: 0; }
+  .sheet { box-shadow: none; width: auto; border-width: 2px; }
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+}
+</style>
+</head>
+
+<body>
+<main class="sheet" role="document" aria-label="Handloom Bandage Label">
+
+  <!-- HEADER -->
+  <header class="ribbon">
+    <div class="brand-small">Arora’s</div>
+    <div class="brand" aria-label="CHIRAG">CHIRAG</div>
+
+    <!-- Lamp Icon -->
+    <svg class="lamp" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-label="Chirag Lamp">
+      <path d="M32 50c-12 0-22-6-22-14h44c0 8-10 14-22 14z" fill="goldenrod"/>
+      <ellipse cx="32" cy="50" rx="22" ry="6" fill="saddlebrown"/>
+      <path d="M32 18c4 6 6 10 6 14s-2 8-6 8-6-4-6-8 2-8 6-14z" fill="orange"/>
+      <path d="M32 10c2 4 3 6 3 9s-1 5-3 5-3-2-3-5 1-5 3-9z" fill="gold"/>
+    </svg>
+  </header>
+
+  <!-- TITLE -->
+  <section class="title">
+    <h2>HANDLOOM ROLLED BANDAGE</h2>
+    <div class="note">(To be sterilized before use)</div>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="grid">
+    <div class="col">
+      <div class="row"><div class="label">M.D. Registration No.</div><div class="value">Anmol-Rohtak HR/M/MD/032084</div></div>
+      <div class="row"><div class="label">Mfd. Date</div><div class="value">July. 2026</div></div>
+      <div class="row"><div class="label">Exp. Date</div><div class="value">June. 2030</div></div>
+      <div class="row"><div class="label">Lot No.</div><div class="value">01 AS</div></div>
+      <div class="row"><div class="label">Retail Price not to exceed</div><div class="value">Rs.200/- <span class="subtle">Taxes Extra</span></div></div>
+    </div>
+
+    <div class="col">
+      <div class="row"><div class="label">Quantity</div><div class="value">1 Dozen Rolls <span class="subtle">(Handloom Product)</span></div></div>
+      <div class="row"><div class="label">Quality</div><div class="value">DELUXE</div></div>
+      <div class="row"><div class="label">Dimensions <span class="subtle">(Approximate)</span></div></div>
+      <div class="dims">
+        <div class="subtle">Breadth (cms.)</div><div class="subtle">Length (mtr.)</div>
+        <div class="value">10</div><div class="value">4</div>
+      </div>
+      <div class="warn">Don't Wrap on Direct Wound</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="maker">Arora Surgicals</div>
+    <div class="addr">Killa No. 55/9/2 Sher Vihar Colony, Bhiwani Road, V. Kutana, Rohtak</div>
+  </footer>
+
+</main>
+</body>
+</html>
